@@ -10,8 +10,6 @@
 
 ---
 
-# 🇮🇩 VERSI BAHASA INDONESIA
-
 ## 1. Latar Belakang
 
 Project ini berangkat dari kebutuhan untuk memahami pergerakan nilai tukar Dolar Singapura (SGD) terhadap Rupiah Indonesia (IDR) sebelum melakukan konversi sebagian dana dari IDR ke SGD.
@@ -324,8 +322,6 @@ This project is developed for educational, analytical, and portfolio purposes.
 Forecasts are based on historical data and statistical modeling assumptions. They do not guarantee future exchange rate movements and should not be considered financial or investment advice.
 
 ---
-
-# 🇬🇧 ENGLISH VERSION
 
 ## 1. Background
 
